@@ -1,0 +1,2 @@
+[console_scripts]
+worktools = worktools.interface.cli:main

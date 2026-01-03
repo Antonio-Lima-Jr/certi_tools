@@ -1,0 +1,9 @@
+README.md
+setup.py
+src/worktools.egg-info/PKG-INFO
+src/worktools.egg-info/SOURCES.txt
+src/worktools.egg-info/dependency_links.txt
+src/worktools.egg-info/entry_points.txt
+src/worktools.egg-info/requires.txt
+src/worktools.egg-info/top_level.txt
+tests/test_parse_timesheet_usecase.py

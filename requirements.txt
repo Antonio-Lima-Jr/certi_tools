@@ -1,0 +1,4 @@
+typer>=0.12
+rich>=13.7
+docling>=1.17
+pandas>=2.2
